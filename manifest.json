@@ -1,1 +1,1 @@
-{"name":"ALFRED OS","short_name":"Alfred","start_url":"./","scope":"./","display":"standalone","background_color":"#101713","theme_color":"#101713","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name":"ALFRED OS","short_name":"Alfred","start_url":"./","scope":"./","display":"standalone","background_color":"#101a16","theme_color":"#101a16","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"},{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
